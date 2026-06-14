@@ -1,6 +1,6 @@
 # benmilne-com/agents
 
-Agent discovery configuration, agent skills, and developer resources for [benmilne.com](https://benmilne.com) — the personal site of [Ben Milne](https://benmilne.com/about), founder of [Dwolla](https://www.dwolla.com/), [Brale](https://www.brale.xyz/), and [Basis Theory](https://basistheory.com/).
+Agent discovery configuration, agent skills, and developer resources for [benmilne.com](https://benmilne.com) — the personal site of [Ben Milne](https://benmilne.com/about), founder of [Brale](https://www.brale.xyz/).
 
 The site serves 73 essays in 14 languages with a public [API](https://benmilne.com/api), [RSS feeds](https://benmilne.com/rss), [OpenAPI spec](https://benmilne.com/openapi.json), and [MCP tools](https://benmilne.com/developers) — all from a single Cloudflare Workers application with content negotiation (HTML, JSON, Markdown from the same URL).
 
