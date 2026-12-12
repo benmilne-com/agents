@@ -18,7 +18,6 @@ Personal site and long-form archive of Ben Milne, founder of Dwolla. 66+ posts o
 | Search (SSE) | https://benmilne.com/api/stream/search?q={query} |
 | Sandbox | https://benmilne.com/sandbox |
 | llms.txt | https://benmilne.com/llms.txt |
-| llms-full.txt | https://benmilne.com/llms-full.txt |
 | RSS | https://benmilne.com/feed.xml |
 | Agent card (A2A) | https://benmilne.com/.well-known/agent-card.json |
 | Agent skills | https://benmilne.com/.well-known/agent-skills/index.json |
